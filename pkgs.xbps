@@ -41,6 +41,7 @@ curl
 chezmoi
 git
 rsync
+restic
 syncthing
 zsh
 duf

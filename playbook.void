@@ -5,7 +5,6 @@ services: dhcpcd udevd wpa_supplicant
 groups: wheel plugdev socklog _seatd
 t460s:	cp /lib/udev/hwdb.d/60-keyboard.hwdb /etc/udev/hwdb.d/ and comment out zoom
 	vt-x enabled in bios seems to prevent full shutdown
-cmdline: loglevel=4 init_on_free=1
 -----------
 # wlsunset, timezone, wpa_supplicant: country
 -----------
