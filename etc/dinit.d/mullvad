@@ -9,5 +9,5 @@ restart = true
 
 depends-on: udevd
 depends-on: rootrw
-depends-on: mullvad-pre
-waits-for: udev-settle
+depends-on: mullvad-modprobe
+waits-for: udev-settle 
