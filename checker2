@@ -1,8 +1,0 @@
-#!/bin/sh
-
-REPO_DIR="$HOME/Projects/etc/etc"
-
-find "$REPO_DIR" -type f | while IFS= read -r src; do
-	rel="${src#"$REPO_DIR/"}"
-	diff -uBZ --color "$src" "/etc/$rel"
-done
