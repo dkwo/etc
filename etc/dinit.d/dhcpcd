@@ -1,9 +1,10 @@
 type = process
 command = /usr/bin/dhcpcd -B -M wlp1s0f0
 log-type = buffer
+log-buffer-size = 65536
 restart = false
 
-depends-on: wpa_supplicant
+depends-on: wpa_supplicant@interface
 depends-ms: dhcpcd-rundir
 
 run-as = _dhcpcd
