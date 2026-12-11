@@ -1,5 +1,5 @@
 type = process
-command = /usr/bin/wpa_supplicant -i $1 -c /etc/wpa_supplicant/wpa_supplicant.conf -I /etc/wpa_supplicant/wpa_secrets.conf -D nl80211
+command = /usr/bin/wpa_supplicant -i $1 -c /etc/wpa_supplicant/wpa_unpriv.conf -I /etc/wpa_supplicant/wpa_secrets.conf -D nl80211
 log-type = buffer
 log-buffer-size = 65536
 restart = true
