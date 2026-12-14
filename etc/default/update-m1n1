@@ -1,0 +1,5 @@
+PAYLOAD=kernel
+BOOT=/boot
+TARGET=/boot/efi/m1n1/boot.bin
+: "${INITRAMFS:=${BOOT:-/boot}/initramfs-${VERSION}.img}"
+DTBS="${BOOT}/dtbs/dtbs-${VERSION}/apple/t8103-j313.dtb"
