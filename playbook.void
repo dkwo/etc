@@ -15,3 +15,5 @@ cryptsetup -y -v luksFormat /dev/nvme0n1p2
 # randomize EFI label
 blkid -o value -s UUID /dev/mapper/cryptroot, /dev/nvme0n1p2
 # set timezone, root and user password/groups/shell
+664 root:_dhcpcd /etc/resolv.conf
+sysusers _wpas
