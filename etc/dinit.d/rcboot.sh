@@ -35,6 +35,7 @@ if [ "$1" != "stop" ]; then
         fi
     done
     for i in /run/vsysctl.d/*.conf; do
+      [ -f "$i" ] || continue
       sysctl -e -p "$i"
     done
     rm -rf -- /run/vsysctl.d
