@@ -1,6 +1,7 @@
 # not packaged or under evaluation
 landrun
 island
+way-secure
 pam_uaccess
 mullvadvpn
 bibigo
@@ -17,6 +18,7 @@ cryptsetup
 turnstile
 snooze
 socklog-void
+syslog-ng
 opendoas
 dinit
 seatd
@@ -87,7 +89,8 @@ asahi-base
 asahi-audio
 tinyramfs
 mesa
-tlp or asahi-macsmc-udev-rules
+tlp
+asahi-macsmc-battery-udev
 limine
 
 
