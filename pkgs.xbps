@@ -87,7 +87,7 @@ asahi-base
 asahi-audio
 tinyramfs
 mesa
-tlp
+tlp or asahi-macsmc-udev-rules
 limine
 
 
